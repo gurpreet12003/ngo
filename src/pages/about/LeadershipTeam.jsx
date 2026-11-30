@@ -11,7 +11,7 @@ import PageHeader from "../../components/PageHeader";
 import { leadershipTeam } from "../../data/siteData";
 
 export default function LeadershipTeam() {
-  const [activeTeam, setActiveTeam] = useState("founding");
+  const [activeTeam, setActiveTeam] = useState("current");
 
   const foundingPrevRef = useRef(null);
   const foundingNextRef = useRef(null);
@@ -41,29 +41,30 @@ export default function LeadershipTeam() {
           <div className="flex justify-center">
             <div className="inline-flex items-center p-1 bg-gray-100 rounded-full border border-gray-200">
 
-              <button
-                type="button"
-                onClick={() => setActiveTeam("founding")}
-                className={`px-6 sm:px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
-                  isFounding
-                    ? "bg-black text-white shadow-md"
-                    : "text-gray-600 hover:text-black"
-                }`}
-              >
-                Founding Team
-              </button>
 
               <button
                 type="button"
                 onClick={() => setActiveTeam("current")}
-                className={`px-6 sm:px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${
-                  !isFounding
+                className={`px-6 sm:px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${!isFounding
                     ? "bg-black text-white shadow-md"
                     : "text-gray-600 hover:text-black"
-                }`}
+                  }`}
               >
                 Current Team
               </button>
+
+
+              <button
+                type="button"
+                onClick={() => setActiveTeam("founding")}
+                className={`px-6 sm:px-8 py-3 rounded-full text-sm font-semibold transition-all duration-300 ${isFounding
+                    ? "bg-black text-white shadow-md"
+                    : "text-gray-600 hover:text-black"
+                  }`}
+              >
+                Founding Team
+              </button>
+
 
             </div>
           </div>

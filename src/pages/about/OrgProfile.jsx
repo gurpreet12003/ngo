@@ -329,20 +329,7 @@ export default function OrgProfile() {
       {activeTab === 'organization' && (
         <section className="bg-white">
 
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-
-            <div className="text-center mb-10">
-
-              <p className="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">
-                Structure
-              </p>
-
-              <h2 className="text-3xl font-bold text-gray-900 font-serif">
-                Organization Chart
-              </h2>
-
-            </div>
-
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
             <OrganizationChart />
 
           </div>

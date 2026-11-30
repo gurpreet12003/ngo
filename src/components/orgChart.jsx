@@ -7,10 +7,10 @@ const president = {
 
 const boardMembers = [
   { name: "Mr. Bablu Vahut", role: "Board Member" },
-  { name: "Mrs. Shaila Diwe", role: "Treasurer" },
+  { name: "Mr. Sachin Satvi", role: "Treasurer" },
   { name: "Mr. Pranjan Raut", role: "Secretary" },
   { name: "Dr. Sharad Satvi", role: "Vice President" },
-  { name: "Mr. Abhijit Pilena", role: "Joint Secretary" },
+  { name: "Mrs. Shaila Diwe", role: "Joint Secretary" },
   { name: "Mr. Vipul Bharsat", role: "Board Member" },
 ];
 
